@@ -18,7 +18,9 @@ PROMPT = """À COMPLÉTER
 
 Code à analyser :
 {code}
-"""
+"Tu es un expert en revue de code Python. Analyse le code ci-dessous et
+réponds en francais, en trois parties : 1. les bugs détectés, avec une explication courte ; 2.
+propose des correction.
 
 
 def ecrire_resultat(texte):
