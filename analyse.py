@@ -16,11 +16,11 @@ MODELES = ["gemini-flash-latest", "gemini-3.5-flash-lite"]
 # Ne touche pas à la ligne {code} : c'est là que le code sera inséré.
 PROMPT = """"Tu es un expert en revue de code Python. Analyse le code ci-dessous et
 réponds en francais, en trois parties : 1. les bugs détectés, avec une explication courte ; 2.
-propose des correction.
+propose des corrections.
 
 Code à analyser :
 {code}
-
+"""
 
 
 def ecrire_resultat(texte):
